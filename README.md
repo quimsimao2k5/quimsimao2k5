@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Boas, sou o Quim! 👋</h1>
-  <h3>Estudante de LCC na Universidade do Minho🎓</h3>
+  <h3>Estudante de MEI na Universidade do Minho🎓</h3>
 </div>
 
 ---
